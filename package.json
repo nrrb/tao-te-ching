@@ -6,7 +6,7 @@
   "devDependencies": {
     "gitbook-plugin-github": "^3.0.0",
     "gitbook-plugin-richquotes": "^0.0.9",
-    "honkit": "^6.2.2"
+    "honkit": "^8.1.0"
   },
   "scripts": {
     "build": "honkit build . docs",
